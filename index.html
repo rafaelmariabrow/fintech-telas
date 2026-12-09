@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso | Início</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-creme font-sans text-ink">
+  <header class="border-b border-linha bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-4 md:px-6 lg:flex-nowrap">
+      <a href="index.html" class="flex items-center gap-2 py-4 text-xl font-extrabold"><span class="h-6 w-6 rounded-full bg-bolso"></span>Bolso</a>
+      <nav class="order-last -mx-4 flex w-[calc(100%+2rem)] overflow-x-auto px-4 lg:order-none lg:mx-0 lg:w-auto lg:flex-1 lg:overflow-visible lg:px-0" aria-label="Menu principal"><a href="index.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-bolso text-ink" aria-current="page">Início</a><a href="lancamentos.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Lançamentos</a><a href="novo-gasto.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Novo gasto</a><a href="metas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Metas</a><a href="alertas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Alertas</a></nav>
+      <p class="flex items-center gap-3 text-sm font-bold">Rafael <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white">R</span></p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-7xl space-y-5 px-4 py-6 md:px-6 md:py-8">
+
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h1 class="text-3xl font-extrabold">Olá, Rafael</h1>
+        <p class="text-muted">Veja como foi seu mês até agora</p>
+      </div>
+      <div class="flex gap-3">
+        <label class="sr-only" for="mes">Mês</label><select id="mes" class="btn-outline"><option>Agosto 2026</option><option>Setembro 2026</option><option selected>Outubro 2026</option></select>
+        <a href="novo-gasto.html" class="btn">+ Novo gasto</a>
+      </div>
+    </div>
+
+    <div class="grid gap-5 lg:grid-cols-[2fr_1fr]">
+      <section class="card flex flex-col" aria-labelledby="gasto">
+        <h2 id="gasto" class="rotulo">Gasto em outubro</h2>
+        <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <p class="text-5xl font-extrabold tracking-tight md:text-6xl">R$ 3.482,90</p>
+          <span class="rounded-md bg-teal-soft px-2 py-1 text-xs font-bold text-teal">8% abaixo de setembro</span>
+        </div>
+        <div class="mt-8 flex h-32 items-end gap-2 md:h-40" role="img" aria-label="Gráfico de gastos diários de 1 a 13 de outubro"><div class="flex-1 rounded-t-md bg-pessego" style="height:35%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:64%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:20%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:85%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:54%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:28%"></div><div class="flex-1 rounded-t-md bg-bolso" style="height:100%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:41%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:72%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:24%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:59%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:48%"></div><div class="flex-1 rounded-t-md bg-pessego" style="height:79%"></div></div>
+        <div class="mt-3 flex justify-between text-xs text-muted"><span>1 out</span><span>gastos diários</span><span>13 out</span></div>
+      </section>
+
+      <section class="card flex flex-col" aria-labelledby="disp">
+        <h2 id="disp" class="rotulo">Ainda disponível</h2>
+        <p class="mt-2 text-4xl font-extrabold text-teal md:text-5xl">R$ 717,10</p>
+        <div class="mt-8 lg:mt-auto">
+          <div class="flex justify-between text-sm font-bold"><span>Meta do mês: R$ 4.200,00</span><span>83%</span></div>
+          <progress class="meta mt-2" value="83" max="100" aria-label="83% da meta usada">83%</progress>
+        </div>
+        <p class="mt-6 text-sm text-muted lg:mt-auto">Faltam 18 dias para o fim do mês</p>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="onde">
+      <div class="flex flex-wrap items-start justify-between gap-2">
+        <div>
+          <h2 id="onde" class="text-lg font-extrabold">Para onde foi o dinheiro</h2>
+          <p class="text-sm text-muted">Cada faixa representa uma categoria</p>
+        </div>
+        <a href="lancamentos.html" class="text-sm font-bold text-bolso hover:underline">Ver lançamentos →</a>
+      </div>
+      <div class="mt-5 flex h-12 gap-0.5 overflow-hidden rounded-xl" role="img" aria-label="Divisão dos gastos por categoria"><div class="bg-teal h-full" style="width:32%"></div><div class="bg-azul h-full" style="width:22%"></div><div class="bg-roxo h-full" style="width:18%"></div><div class="bg-verm h-full" style="width:15%"></div><div class="bg-ouro h-full" style="width:8%"></div><div class="bg-areia h-full" style="width:4%"></div></div>
+      <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-3 lg:grid-cols-6">
+        <li class="border-t-4 border-teal pt-3">
+          <p class="text-sm font-bold">Alimentação</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 1.120,40</p>
+          <p class="text-sm text-muted">32% do total</p>
+        </li>
+        <li class="border-t-4 border-azul pt-3">
+          <p class="text-sm font-bold">Transporte</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 780,00</p>
+          <p class="text-sm text-muted">22% do total</p>
+        </li>
+        <li class="border-t-4 border-roxo pt-3">
+          <p class="text-sm font-bold">Lazer</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 612,50</p>
+          <p class="text-sm text-muted">18% do total</p>
+        </li>
+        <li class="border-t-4 border-verm pt-3">
+          <p class="text-sm font-bold">Saúde</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 524,00</p>
+          <p class="text-sm text-muted">15% do total</p>
+        </li>
+        <li class="border-t-4 border-ouro pt-3">
+          <p class="text-sm font-bold">Educação</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 290,00</p>
+          <p class="text-sm text-muted">8% do total</p>
+        </li>
+        <li class="border-t-4 border-areia pt-3">
+          <p class="text-sm font-bold">Outros</p>
+          <p class="text-xl font-extrabold sm:text-2xl">R$ 156,00</p>
+          <p class="text-sm text-muted">4% do total</p>
+        </li>
+      </ul>
+    </section>
+  
+  </main>
+</body>
+</html>

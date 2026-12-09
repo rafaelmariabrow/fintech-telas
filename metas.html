@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso | Metas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-creme font-sans text-ink">
+  <header class="border-b border-linha bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-4 md:px-6 lg:flex-nowrap">
+      <a href="index.html" class="flex items-center gap-2 py-4 text-xl font-extrabold"><span class="h-6 w-6 rounded-full bg-bolso"></span>Bolso</a>
+      <nav class="order-last -mx-4 flex w-[calc(100%+2rem)] overflow-x-auto px-4 lg:order-none lg:mx-0 lg:w-auto lg:flex-1 lg:overflow-visible lg:px-0" aria-label="Menu principal"><a href="index.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Início</a><a href="lancamentos.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Lançamentos</a><a href="novo-gasto.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Novo gasto</a><a href="metas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-bolso text-ink" aria-current="page">Metas</a><a href="alertas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Alertas</a></nav>
+      <p class="flex items-center gap-3 text-sm font-bold">Rafael <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white">R</span></p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-7xl space-y-5 px-4 py-6 md:px-6 md:py-8">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div><h1 class="text-3xl font-extrabold">Metas por categoria</h1><p class="text-muted">Digite o teto mensal de cada uma</p></div>
+      <div class="flex flex-wrap gap-3"><button type="reset" form="fm" class="btn-outline">Repetir mês anterior</button><button type="submit" form="fm" class="btn">Salvar metas</button></div>
+    </div>
+    <form id="fm" action="index.html" method="get" class="overflow-hidden rounded-2xl border border-linha bg-white">
+      <div class="hidden bg-linha/50 px-4 py-3 md:grid md:grid-cols-[10rem_1fr_9rem_8rem] md:gap-x-6"><span class="rotulo">Categoria</span><span class="rotulo">Progresso no mês</span><span class="rotulo">Meta mensal</span><span class="rotulo text-center">Situação</span></div>
+      <ul class="divide-y divide-linha">
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-teal"></span>Alimentação</p>
+          <div><progress class="prog [--c:var(--color-teal)]" value="80" max="100" aria-label="Alimentação: 80% da meta">80%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 1.120,40</span><span>80%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Alimentação</span><input type="text" inputmode="decimal" name="meta-alimentacao" value="R$ 1.400,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-teal-soft px-3 py-1 text-xs font-bold text-teal">No caminho</span>
+        </li>
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-azul"></span>Transporte</p>
+          <div><progress class="prog [--c:var(--color-verm)]" value="100" max="100" aria-label="Transporte: 111% da meta">111%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 780,00</span><span>111%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Transporte</span><input type="text" inputmode="decimal" name="meta-transporte" value="R$ 700,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-verm-soft px-3 py-1 text-xs font-bold text-verm">Excedida</span>
+        </li>
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-roxo"></span>Lazer</p>
+          <div><progress class="prog [--c:var(--color-teal)]" value="76" max="100" aria-label="Lazer: 76% da meta">76%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 612,50</span><span>76%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Lazer</span><input type="text" inputmode="decimal" name="meta-lazer" value="R$ 800,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-teal-soft px-3 py-1 text-xs font-bold text-teal">No caminho</span>
+        </li>
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-verm"></span>Saúde</p>
+          <div><progress class="prog [--c:var(--color-ouro)]" value="87" max="100" aria-label="Saúde: 87% da meta">87%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 524,00</span><span>87%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Saúde</span><input type="text" inputmode="decimal" name="meta-saude" value="R$ 600,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-ouro-soft px-3 py-1 text-xs font-bold text-ouro">Atenção</span>
+        </li>
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-ouro"></span>Educação</p>
+          <div><progress class="prog [--c:var(--color-teal)]" value="57" max="100" aria-label="Educação: 57% da meta">57%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 290,00</span><span>57%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Educação</span><input type="text" inputmode="decimal" name="meta-educacao" value="R$ 500,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-teal-soft px-3 py-1 text-xs font-bold text-teal">No caminho</span>
+        </li>
+        <li class="grid items-center gap-x-6 gap-y-3 px-4 py-4 md:grid-cols-[10rem_1fr_9rem_8rem]">
+          <p class="flex items-center gap-3 font-bold"><span class="h-3 w-3 rounded-full bg-areia"></span>Outros</p>
+          <div><progress class="prog [--c:var(--color-teal)]" value="78" max="100" aria-label="Outros: 78% da meta">78%</progress>
+            <p class="mt-1 flex justify-between text-sm text-muted"><span>Gasto R$ 156,00</span><span>78%</span></p></div>
+          <label class="block"><span class="sr-only">Meta mensal de Outros</span><input type="text" inputmode="decimal" name="meta-outros" value="R$ 200,00" class="campo mt-0 font-extrabold"></label>
+          <span class="justify-self-start md:justify-self-center rounded-md bg-teal-soft px-3 py-1 text-xs font-bold text-teal">No caminho</span>
+        </li>
+      </ul>
+    </form>
+    <section class="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-ink p-5 text-white md:px-6" aria-label="Resumo das metas">
+      <div><p class="text-xs font-bold tracking-wider text-areia uppercase">Soma das metas</p><p class="text-3xl font-extrabold">R$ 4.200,00</p></div>
+      <div class="flex gap-8"><div><p class="text-xs font-bold tracking-wider text-areia uppercase">Já gasto</p><p class="text-xl font-extrabold">R$ 3.482,90</p></div>
+      <div><p class="text-xs font-bold tracking-wider text-areia uppercase">Disponível</p><p class="text-xl font-extrabold text-teal-claro">R$ 717,10</p></div></div>
+    </section>
+  </main>
+</body>
+</html>

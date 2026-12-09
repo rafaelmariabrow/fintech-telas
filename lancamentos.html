@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso | Lançamentos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-creme font-sans text-ink">
+  <header class="border-b border-linha bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-4 md:px-6 lg:flex-nowrap">
+      <a href="index.html" class="flex items-center gap-2 py-4 text-xl font-extrabold"><span class="h-6 w-6 rounded-full bg-bolso"></span>Bolso</a>
+      <nav class="order-last -mx-4 flex w-[calc(100%+2rem)] overflow-x-auto px-4 lg:order-none lg:mx-0 lg:w-auto lg:flex-1 lg:overflow-visible lg:px-0" aria-label="Menu principal"><a href="index.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Início</a><a href="lancamentos.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-bolso text-ink" aria-current="page">Lançamentos</a><a href="novo-gasto.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Novo gasto</a><a href="metas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Metas</a><a href="alertas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Alertas</a></nav>
+      <p class="flex items-center gap-3 text-sm font-bold">Rafael <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white">R</span></p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-7xl space-y-5 px-4 py-6 md:px-6 md:py-8">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div><h1 class="text-3xl font-extrabold">Lançamentos</h1><p class="text-muted">Seus gastos organizados por dia</p></div>
+      <div class="flex flex-wrap gap-3"><a href="novo-gasto.html" class="btn">+ Novo gasto</a></div>
+    </div>
+    <div class="grid gap-5 lg:grid-cols-[18rem_1fr] lg:items-start">
+      <aside class="card min-w-0 space-y-5" aria-label="Filtros">
+        <label class="block"><span class="rotulo">Período</span><select class="campo"><option>1 a 13 de outubro</option><option>Setembro</option><option>Agosto</option></select></label>
+        <fieldset><legend class="rotulo mb-3">Categorias</legend><div class="grid grid-cols-2 gap-3 lg:grid-cols-1"><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-teal" class="h-5 w-5 accent-bolso" checked>Alimentação</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-azul" class="h-5 w-5 accent-bolso" checked>Transporte</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-roxo" class="h-5 w-5 accent-bolso" checked>Lazer</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-verm" class="h-5 w-5 accent-bolso" checked>Saúde</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-ouro" class="h-5 w-5 accent-bolso" checked>Educação</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="c-areia" class="h-5 w-5 accent-bolso" checked>Outros</label></div></fieldset>
+        <fieldset><legend class="rotulo mb-3">Pagamento</legend><div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-1"><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="p-credito" class="h-5 w-5 accent-bolso" checked>Crédito</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="p-debito" class="h-5 w-5 accent-bolso" checked>Débito</label><label class="flex cursor-pointer items-center gap-3 font-bold"><input type="checkbox" id="p-pix" class="h-5 w-5 accent-bolso" checked>Pix</label></div></fieldset>
+        <div class="border-t border-linha pt-4"><p class="rotulo">Total do mês</p><p class="text-3xl font-extrabold">R$ 3.482,90</p><p class="mt-1 text-xs text-muted">Desmarque uma opção para esconder os lançamentos.</p></div>
+      </aside>
+      <div class="min-w-0 space-y-5">
+        <section><h2 class="mb-2 font-bold">Hoje · 13 de outubro</h2><ul class="divide-y divide-linha overflow-hidden rounded-xl border border-linha bg-white">
+          <li data-cat="teal" data-pg="credito" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-teal"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Almoço com a equipe</p><p class="text-sm text-muted">Crédito</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-teal-soft px-2 py-1 text-xs font-bold text-teal">Alimentação</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 87,50</p>
+          </li>
+        </ul></section>
+        <section><h2 class="mb-2 font-bold">Ontem · 12 de outubro</h2><ul class="divide-y divide-linha overflow-hidden rounded-xl border border-linha bg-white">
+          <li data-cat="azul" data-pg="debito" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-azul"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Aplicativo de transporte</p><p class="text-sm text-muted">Débito</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-azul-soft px-2 py-1 text-xs font-bold text-azul">Transporte</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 32,90</p>
+          </li>
+          <li data-cat="roxo" data-pg="credito" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-roxo"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Ingressos de cinema</p><p class="text-sm text-muted">Crédito</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-roxo-soft px-2 py-1 text-xs font-bold text-roxo">Lazer</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 64,00</p>
+          </li>
+        </ul></section>
+        <section><h2 class="mb-2 font-bold">Sábado · 10 de outubro</h2><ul class="divide-y divide-linha overflow-hidden rounded-xl border border-linha bg-white">
+          <li data-cat="verm" data-pg="pix" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-verm"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Farmácia</p><p class="text-sm text-muted">Pix</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-verm-soft px-2 py-1 text-xs font-bold text-verm">Saúde</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 118,30</p>
+          </li>
+          <li data-cat="ouro" data-pg="credito" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-ouro"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Curso online de design</p><p class="text-sm text-muted">Crédito</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-ouro-soft px-2 py-1 text-xs font-bold text-ouro">Educação</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 249,00</p>
+          </li>
+          <li data-cat="teal" data-pg="debito" class="flex items-center gap-3 px-4 py-3">
+            <span class="h-9 w-1.5 shrink-0 rounded-full bg-teal"></span>
+            <div class="min-w-0 flex-1"><p class="truncate font-bold">Supermercado</p><p class="text-sm text-muted">Débito</p></div>
+            <span class="hidden sm:inline"><span class="rounded-md bg-teal-soft px-2 py-1 text-xs font-bold text-teal">Alimentação</span></span>
+            <p class="w-20 text-right sm:w-24 font-extrabold whitespace-nowrap">R$ 163,00</p>
+          </li>
+        </ul></section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

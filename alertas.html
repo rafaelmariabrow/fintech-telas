@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso | Alertas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-creme font-sans text-ink">
+  <header class="border-b border-linha bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-4 md:px-6 lg:flex-nowrap">
+      <a href="index.html" class="flex items-center gap-2 py-4 text-xl font-extrabold"><span class="h-6 w-6 rounded-full bg-bolso"></span>Bolso</a>
+      <nav class="order-last -mx-4 flex w-[calc(100%+2rem)] overflow-x-auto px-4 lg:order-none lg:mx-0 lg:w-auto lg:flex-1 lg:overflow-visible lg:px-0" aria-label="Menu principal"><a href="index.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Início</a><a href="lancamentos.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Lançamentos</a><a href="novo-gasto.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Novo gasto</a><a href="metas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Metas</a><a href="alertas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-bolso text-ink" aria-current="page">Alertas</a></nav>
+      <p class="flex items-center gap-3 text-sm font-bold">Rafael <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white">R</span></p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-7xl space-y-5 px-4 py-6 md:px-6 md:py-8">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div><h1 class="text-3xl font-extrabold">Alertas</h1><p class="text-muted">Avisos sobre suas metas, separados por urgência</p></div>
+      <div class="flex flex-wrap gap-3"><label for="lidos" class="btn-outline cursor-pointer"><span class="lido-off">Marcar todos como lidos</span><span class="lido-on">Todos lidos ✓ (desfazer)</span></label></div>
+    </div>
+    <input type="checkbox" id="lidos" class="sr-only">
+    <div class="grid gap-5 md:grid-cols-3 md:items-start">
+      <section class="space-y-3 rounded-2xl bg-verm-soft p-4" aria-label="Meta excedida">
+        <div class="flex items-center justify-between"><span class="rounded-md bg-white/60 px-2 py-1 text-xs font-bold text-verm">Meta excedida</span><span class="font-bold text-muted">2</span></div>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Transporte passou da meta</h3><span class="text-xs text-muted">08:42</span></div>
+            <p class="mt-1 text-sm text-muted">Você gastou R$ 780,00 de uma meta de R$ 700,00. Excedente de R$ 80,00.</p><p class="mt-3 flex gap-4 text-sm font-bold text-bolso"><a href="metas.html" class="hover:underline">Ajustar meta</a><a href="lancamentos.html" class="hover:underline">Ver gastos</a></p>
+          </article>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Meta de Transporte em 90%</h3><span class="text-xs text-muted">Ontem</span></div>
+            <p class="mt-1 text-sm text-muted">Aviso enviado antes de ultrapassar o limite.</p>
+          </article>
+      </section>
+      <section class="space-y-3 rounded-2xl bg-ouro-soft p-4" aria-label="Perto do limite">
+        <div class="flex items-center justify-between"><span class="rounded-md bg-white/60 px-2 py-1 text-xs font-bold text-ouro">Perto do limite</span><span class="font-bold text-muted">3</span></div>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Saúde chegou a 87%</h3><span class="text-xs text-muted">Hoje</span></div>
+            <p class="mt-1 text-sm text-muted">Restam R$ 76,00 para o resto do mês.</p><p class="mt-3 flex gap-4 text-sm font-bold text-bolso"><a href="metas.html" class="hover:underline">Ajustar meta</a><a href="lancamentos.html" class="hover:underline">Ver gastos</a></p>
+          </article>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Alimentação chegou a 80%</h3><span class="text-xs text-muted">Ontem</span></div>
+            <p class="mt-1 text-sm text-muted">Restam R$ 279,60 para o resto do mês.</p><p class="mt-3 flex gap-4 text-sm font-bold text-bolso"><a href="metas.html" class="hover:underline">Ajustar meta</a><a href="lancamentos.html" class="hover:underline">Ver gastos</a></p>
+          </article>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Lazer chegou a 75%</h3><span class="text-xs text-muted">Seg</span></div>
+            <p class="mt-1 text-sm text-muted">Restam R$ 187,50 para o resto do mês.</p>
+          </article>
+      </section>
+      <section class="space-y-3 rounded-2xl bg-teal-soft p-4" aria-label="Informativos">
+        <div class="flex items-center justify-between"><span class="rounded-md bg-white/60 px-2 py-1 text-xs font-bold text-teal">Informativos</span><span class="font-bold text-muted">2</span></div>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Resumo da semana pronto</h3><span class="text-xs text-muted">Dom</span></div>
+            <p class="mt-1 text-sm text-muted">Você gastou R$ 812,40 nos últimos 7 dias, 6% a menos que na semana anterior.</p>
+          </article>
+          <article class="alerta rounded-xl border border-linha bg-white p-4">
+            <div class="flex justify-between gap-3"><h3 class="font-bold">Educação está tranquila</h3><span class="text-xs text-muted">Sáb</span></div>
+            <p class="mt-1 text-sm text-muted">Apenas 58% da meta utilizada.</p>
+          </article>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

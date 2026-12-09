@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso | Novo gasto</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-creme font-sans text-ink">
+  <header class="border-b border-linha bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 px-4 md:px-6 lg:flex-nowrap">
+      <a href="index.html" class="flex items-center gap-2 py-4 text-xl font-extrabold"><span class="h-6 w-6 rounded-full bg-bolso"></span>Bolso</a>
+      <nav class="order-last -mx-4 flex w-[calc(100%+2rem)] overflow-x-auto px-4 lg:order-none lg:mx-0 lg:w-auto lg:flex-1 lg:overflow-visible lg:px-0" aria-label="Menu principal"><a href="index.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Início</a><a href="lancamentos.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Lançamentos</a><a href="novo-gasto.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-bolso text-ink" aria-current="page">Novo gasto</a><a href="metas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Metas</a><a href="alertas.html" class="px-3 py-4 text-sm font-semibold whitespace-nowrap border-b-4 border-transparent text-muted hover:text-ink">Alertas</a></nav>
+      <p class="flex items-center gap-3 text-sm font-bold">Rafael <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-white">R</span></p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-3xl space-y-5 px-4 py-6 md:px-6 md:py-8">
+    <div class="text-center"><h1 class="text-3xl font-extrabold">Registrar novo gasto</h1><p class="text-muted">Leva menos de um minuto</p></div>
+    <ol class="flex items-center justify-between gap-3" aria-label="Etapas"><li class="flex items-center gap-2 font-bold "><span class="grid h-8 w-8 place-items-center rounded-full bg-ink text-white">1</span><span class="hidden sm:inline">Valor</span></li><li class="flex items-center gap-2 font-bold "><span class="grid h-8 w-8 place-items-center rounded-full bg-ink text-white">2</span><span class="hidden sm:inline">Detalhes</span></li><li class="flex items-center gap-2 font-bold text-muted"><span class="grid h-8 w-8 place-items-center rounded-full border border-linha bg-white">3</span><span class="hidden sm:inline">Confirmar</span></li></ol>
+    <form action="lancamentos.html" method="get" class="space-y-5">
+      <div class="card space-y-6">
+        <label class="block text-center"><span class="rotulo">Quanto foi?</span>
+          <span class="mx-auto mt-2 flex max-w-xs items-baseline justify-center gap-2 border-b-2 border-ink"><span class="text-2xl font-extrabold text-muted">R$</span>
+          <input type="number" name="valor" min="0.01" step="0.01" placeholder="0,00" required class="w-full min-w-0 bg-transparent py-1 text-5xl font-extrabold outline-none"></span></label>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <label class="block"><span class="rotulo">O que foi</span><input type="text" name="descricao" placeholder="Ex.: Almoço com a equipe" required class="campo"></label>
+          <label class="block"><span class="rotulo">Quando</span><input type="date" name="data" required class="campo"></label>
+        </div>
+        <fieldset><legend class="rotulo mb-2">Categoria</legend><div class="flex flex-wrap gap-2"><label class="cursor-pointer"><input type="radio" name="categoria" value="Alimentação" class="peer sr-only" checked><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Alimentação</span></label><label class="cursor-pointer"><input type="radio" name="categoria" value="Transporte" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Transporte</span></label><label class="cursor-pointer"><input type="radio" name="categoria" value="Lazer" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Lazer</span></label><label class="cursor-pointer"><input type="radio" name="categoria" value="Saúde" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Saúde</span></label><label class="cursor-pointer"><input type="radio" name="categoria" value="Educação" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Educação</span></label><label class="cursor-pointer"><input type="radio" name="categoria" value="Outros" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Outros</span></label></div></fieldset>
+        <fieldset><legend class="rotulo mb-2">Como pagou</legend><div class="flex flex-wrap gap-2"><label class="cursor-pointer"><input type="radio" name="pagamento" value="Crédito" class="peer sr-only" checked><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Crédito</span></label><label class="cursor-pointer"><input type="radio" name="pagamento" value="Débito" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Débito</span></label><label class="cursor-pointer"><input type="radio" name="pagamento" value="Pix" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Pix</span></label><label class="cursor-pointer"><input type="radio" name="pagamento" value="Dinheiro" class="peer sr-only"><span class="block rounded-lg border-2 border-linha px-4 py-2 font-bold peer-checked:border-bolso peer-checked:bg-bolso-soft peer-focus-visible:outline-2 peer-focus-visible:outline-bolso">Dinheiro</span></label></div></fieldset>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <a href="index.html" class="btn-outline">Cancelar</a>
+        <div class="flex flex-wrap items-center gap-4"><p class="text-sm font-bold text-ouro">Alimentação chegará a 88% da meta</p><button type="submit" class="btn">Salvar gasto</button></div>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
